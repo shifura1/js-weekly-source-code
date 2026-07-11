@@ -1,0 +1,131 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "owner": "Ankunda Shifra",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": 2022,
+      "plateNumber": "UB 456 KS",
+      "registrationDate": "2022-03-15",
+      "lastServiceDate": "2024-01-10",
+      "price": 25000000,
+      "imageUrl": "https://images.unsplash.com/photo-1578814050067-2b92ec5a405b?w=500&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "owner": "Kato Joseph",
+      "brand": "Honda",
+      "model": "Civic",
+      "year": 2021,
+      "plateNumber": "UB 789 AB",
+      "registrationDate": "2021-06-20",
+      "lastServiceDate": "2024-02-05",
+      "price": 22000000,
+      "imageUrl": "https://images.unsplash.com/photo-1594433707802-0ff5dba68d13?w=500&h=300&fit=crop"
+    },
+    {
+      "id": 3,
+      "owner": "Nalwoga Grace",
+      "brand": "Ford",
+      "model": "Focus",
+      "year": 2023,
+      "plateNumber": "UB 234 XY",
+      "registrationDate": "2023-01-12",
+      "lastServiceDate": "2024-03-01",
+      "price": 28000000,
+      "imageUrl": "https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=500&h=300&fit=crop"
+    },
+    {
+      "id": 4,
+      "owner": "Mugisha David",
+      "brand": "Mazda",
+      "model": "CX-5",
+      "year": 2020,
+      "plateNumber": "UB 567 MN",
+      "registrationDate": "2020-09-08",
+      "lastServiceDate": "2024-01-25",
+      "price": 26000000,
+      "imageUrl": "https://images.unsplash.com/photo-1606611013016-969c19d4a91f?w=500&h=300&fit=crop"
+    },
+    {
+      "id": 5,
+      "owner": "Kiiza Blessing",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "year": 2023,
+      "plateNumber": "UB 890 CD",
+      "registrationDate": "2023-05-10",
+      "lastServiceDate": "2024-02-20",
+      "price": 18000000,
+      "imageUrl": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=500&h=300&fit=crop"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Oil Change",
+      "description": "Regular oil and filter change",
+      "duration": "30 minutes",
+      "cost": 50
+    },
+    {
+      "id": 2,
+      "name": "Tire Rotation",
+      "description": "Rotate and balance tires",
+      "duration": "45 minutes",
+      "cost": 75
+    },
+    {
+      "id": 3,
+      "name": "Brake Service",
+      "description": "Brake inspection and replacement",
+      "duration": "2 hours",
+      "cost": 150
+    },
+    {
+      "id": 4,
+      "name": "Air Filter Replacement",
+      "description": "Replace engine air filter",
+      "duration": "20 minutes",
+      "cost": 35
+    }
+  ],
+  "parts": [
+    {
+      "id": 1,
+      "name": "Oil Filter",
+      "brand": "Mobil",
+      "price": 15,
+      "quantity": 50
+    },
+    {
+      "id": 2,
+      "name": "Air Filter",
+      "brand": "Mann",
+      "price": 25,
+      "quantity": 30
+    },
+    {
+      "id": 3,
+      "name": "Brake Pads",
+      "brand": "Brembo",
+      "price": 85,
+      "quantity": 20
+    },
+    {
+      "id": 4,
+      "name": "Spark Plugs",
+      "brand": "NGK",
+      "price": 8,
+      "quantity": 100
+    },
+    {
+      "id": 5,
+      "name": "Battery",
+      "brand": "Exide",
+      "price": 120,
+      "quantity": 15
+    }
+  ]
+}
